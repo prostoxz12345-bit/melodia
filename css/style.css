@@ -1,0 +1,149 @@
+*{
+    box-sizing: border-box;
+}
+.header{
+    background-color: #635854;
+padding-top: 12px;
+padding-bottom: 12px;
+border-bottom: 4px solid #3596F5;
+}
+.navbar-menu{
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+    display: flex;
+    text-align: center;
+}
+.navbar-item{
+margin-left: 40px;
+margin-right: 40px;
+}
+.navbar-link{
+    text-decoration: none;
+    color: #fff;
+}
+.navbar{
+max-width: 1280px;
+margin: auto;
+justify-content: space-between;
+display: flex;
+align-items: center;
+}
+body{
+    font-family: 'Roboto', sans-serif;
+}
+.navbar-text{
+    display:block;
+    color: #fff;
+    margin-bottom: 4px;
+    font-size: 14px;
+    line-height: 16px;
+}
+.navbar-contacts{
+    text-align: right;
+}
+.navbar-phone{
+    font-weight: 700;
+    font-size: 17px;
+    line-height: 20px;
+    text-decoration: none;
+    color: #fff;
+}
+.wrapper {
+    width: 20px;
+    margin-right: 1000;
+}
+.container {
+display: flex;
+height: 100vh;
+}
+
+.first-image {
+flex: 1;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+.second-image {
+flex: 1;
+display: flex;
+justify-content: flex-start; 
+align-items: flex-start;     
+padding-top: 10%; 
+padding-left: 10%;
+}
+
+
+.second-image img {
+max-width: 80%; 
+}
+
+
+
+
+.third-image {
+position: absolute;
+top: 60vh; 
+left: 70%;    
+transform: translate(-50%, -50%);
+}
+.footer{
+    background-color: #D7D7D7;
+    padding-top: 56px;
+    padding-bottom: 56px;
+    border-top: 4px solid #3596f5;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 37%;
+}
+.footer-menu{
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+    display: flex;
+    text-align: center;
+}
+.footer-item{
+    margin-left: 40px;
+    margin-right: 40px;
+}
+.footer-link{
+    text-decoration: none;
+    color: white;
+}
+.footer-text{
+    display: block;
+    color: white;
+    margin-bottom: 4px;
+    font-size: 14px;
+    line-height: 16px;
+}
+.footer-contacts{
+    text-align: left;
+}
+.footer-phone{
+    font-weight: 700;
+    font-size: 17px;
+    line-height: 20px;
+    text-decoration: none;
+    color: white;
+}
+.icon{
+    width: 35px;
+}
+.fav {
+    margin-left: 70px
+}
+.Frame-2{
+position: absolute;
+top: 90vh; 
+left: 70%;    
+transform: translate(-50%, -50%);
+
+}
+.first-image{
+padding-left: 30px;
+}
